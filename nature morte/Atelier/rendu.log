@@ -1,0 +1,11 @@
+/Users/nadhoir/Documents/creation/playground/gpt-6.3/Atelier/magnolias.py:31: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world=b.data.worlds.new('Ambiance');s.world.use_nodes=True
+/Users/nadhoir/Documents/creation/playground/gpt-6.3/Atelier/magnolias.py:46: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(n);m.use_nodes=True;nt=m.node_tree;bs=nt.nodes.get('Principled BSDF')
+Info: Saved as "Les Magnolias.blend"
+Cycles ('Mem: 1M | Synchronizing object | Vase • profil éditable', None)
+Cycles ('Mem: 1M | Synchronizing object | Coupe • pied douche', None)
+Cycles ('Mem: 6382M | 13 / 80 render kernels loaded (may take a few minutes the first time)', None)
+Cycles ('Mem: 6382M | 73 / 80 render kernels loaded (may take a few minutes the first time)', None)
+Cycles ('Mem: 6382M | 78 / 80 render kernels loaded (may take a few minutes the first time)', None)
+Cycles ('Mem: 6382M | 79 / 80 render kernels loaded (may take a few minutes the first time)', None)

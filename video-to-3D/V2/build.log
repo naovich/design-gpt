@@ -1,0 +1,99 @@
+/Users/nadhoir/Documents/creation/playground/gpt-6.3/video-to-3D/V2/model.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(n);m.use_nodes=True;m.diffuse_color=(*col,1)
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+23:43:54 | INFO: Starting glTF 2.0 export
+23:43:54 | INFO: Extracting primitive: Côté
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Côté.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Dressing
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Montant
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Montant.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Montant.002
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Montant.003
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Mur
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Plafond
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Sol
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.002
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.003
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.004
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.005
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.006
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.007
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Traverse.008
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Anatomie • visage et corps
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+23:43:54 | INFO: Extracting primitive: Bouche
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Chaîne
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Chaîne.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Créole
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Créole.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Masse capillaire
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Masse capillaire.001
+23:43:54 | INFO: Primitives created: 1
+23:43:54 | INFO: Extracting primitive: Mèches • 1
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Mèches • -1
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Ourlet
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Ourlet.001
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Pendentif
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Perle
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Perle.001
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Regard
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Regard.001
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Robe • crêpe et drapé
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Sourcils et cils
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Éclat
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Éclat.001
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Œil
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Œil.001
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Vantail
+23:43:55 | INFO: Primitives created: 1
+23:43:55 | INFO: Extracting primitive: Vantail.001
+23:43:55 | INFO: Primitives created: 1
+23:43:56 | INFO: Finished glTF 2.0 export in 1.8393561840057373 s
+
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
