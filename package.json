@@ -1,0 +1,21 @@
+{
+  "name": "gpt-6.3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.cjs 1 2 3 4 m",
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
